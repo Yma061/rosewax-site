@@ -182,6 +182,14 @@ const I18N = {
 
     "wshot.4d": "Vos playlists et une recherche dans tous les titres.",
 
+    "wshot.1a": "Écran d’accueil de Rosewax sur Windows",
+
+    "wshot.2a": "Suivi d’une playlist en cours de téléchargement dans Rosewax",
+
+    "wshot.3a": "Écran En lecture de Rosewax avec la pochette et la file d’attente",
+
+    "wshot.4a": "Bibliothèque de playlists de Rosewax",
+
  
 
     "resp.title": "Utilisation responsable",
@@ -403,6 +411,14 @@ const I18N = {
     "wshot.4t": "Library",
 
     "wshot.4d": "Your playlists and a search across every track.",
+
+    "wshot.1a": "Rosewax home screen on Windows",
+
+    "wshot.2a": "A playlist being downloaded in Rosewax, track by track",
+
+    "wshot.3a": "Rosewax Now playing screen with cover art and queue",
+
+    "wshot.4a": "Rosewax playlist library",
 
  
 
@@ -626,6 +642,14 @@ const I18N = {
 
     "wshot.4d": "Tus playlists y una búsqueda en todas las canciones.",
 
+    "wshot.1a": "Pantalla de inicio de Rosewax en Windows",
+
+    "wshot.2a": "Una playlist descargándose en Rosewax, canción por canción",
+
+    "wshot.3a": "Pantalla de reproducción de Rosewax con portada y cola",
+
+    "wshot.4a": "Biblioteca de playlists de Rosewax",
+
  
 
     "resp.title": "Uso responsable",
@@ -848,6 +872,14 @@ const I18N = {
 
     "wshot.4d": "Deine Playlists und eine Suche über alle Titel.",
 
+    "wshot.1a": "Rosewax-Startseite unter Windows",
+
+    "wshot.2a": "Eine Playlist wird in Rosewax Titel für Titel heruntergeladen",
+
+    "wshot.3a": "Rosewax-Wiedergabe mit Cover und Warteschlange",
+
+    "wshot.4a": "Rosewax-Playlist-Bibliothek",
+
  
 
     "resp.title": "Verantwortungsvolle Nutzung",
@@ -1069,6 +1101,14 @@ const I18N = {
     "wshot.4t": "Libreria",
 
     "wshot.4d": "Le tue playlist e una ricerca in tutti i brani.",
+
+    "wshot.1a": "Schermata iniziale di Rosewax su Windows",
+
+    "wshot.2a": "Una playlist in download su Rosewax, brano per brano",
+
+    "wshot.3a": "Schermata In riproduzione di Rosewax con copertina e coda",
+
+    "wshot.4a": "Libreria di playlist di Rosewax",
 
  
 
