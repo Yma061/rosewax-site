@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO:debut (bloc généré par build.py, ne pas modifier à la main) -->
+  <title>Rosewax – Tus playlists sin conexión en Windows y Android</title>
+  <meta name="description" content="Rosewax: aplicación de código abierto para Windows y Android para organizar tus archivos de audio autorizados y escucharlos sin conexión.">
+  <link rel="canonical" href="https://example.com/es/">
+  <link rel="alternate" hreflang="fr" href="https://example.com/">
+  <link rel="alternate" hreflang="en" href="https://example.com/en/">
+  <link rel="alternate" hreflang="es" href="https://example.com/es/">
+  <link rel="alternate" hreflang="de" href="https://example.com/de/">
+  <link rel="alternate" hreflang="it" href="https://example.com/it/">
+  <link rel="alternate" hreflang="x-default" href="https://example.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rosewax">
+  <meta property="og:title" content="Rosewax – Tus playlists sin conexión en Windows y Android">
+  <meta property="og:description" content="Rosewax: aplicación de código abierto para Windows y Android para organizar tus archivos de audio autorizados y escucharlos sin conexión.">
+  <meta property="og:url" content="https://example.com/es/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="it_IT">
+  <!-- À ajouter quand l'image existera (1200×630 px) : <meta property="og:image" content="https://…/apercu.png"> -->
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Rosewax",
+  "description": "Rosewax: aplicación de código abierto para Windows y Android para organizar tus archivos de audio autorizados y escucharlos sin conexión.",
+  "url": "https://example.com/es/",
+  "inLanguage": "es",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows 10, Windows 11, Android 8.0+",
+  "softwareVersion": "2.0.0",
+  "downloadUrl": "https://github.com/Yma061/Rosewax/releases",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "sameAs": "https://github.com/Yma061/Rosewax"
+}
+  </script>
+  <!-- SEO:fin -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu" data-i18n="a11y.skip">Ir al contenido</a>
+
+  <!-- 1. Navigation -->
+  <header class="nav">
+    <div class="wrap">
+      <a href="#top" class="logo" aria-label="Rosewax, volver arriba" data-i18n-aria="aria.logo">
+        <span class="logo-mark">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </span>
+        Rosewax
+      </a>
+      <button class="nav-toggle" aria-label="Abrir el menú" data-label-open="Abrir el menú" data-label-close="Cerrar el menú" data-i18n-attr="aria-label:aria.menu,data-label-open:aria.menu,data-label-close:aria.close" aria-expanded="false" aria-controls="nav-links">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#fonctionnalites" data-i18n="nav.features">Funciones</a></li>
+        <li><a href="#installation" data-i18n="nav.install">Instalación</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        <li><a href="https://github.com/Yma061/Rosewax" target="_blank" rel="noopener" data-i18n="nav.source">Código fuente<span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a></li>
+      </ul>
+      <div class="nav-end">
+        <label class="lang-switch">
+          <span class="sr-only" data-i18n="lang.label">Idioma</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          <span class="lang-code" aria-hidden="true">ES</span>
+          <select id="lang-select">
+            <option value="fr" lang="fr" data-href="../">Français</option>
+            <option value="en" lang="en" data-href="../en/">English</option>
+            <option value="es" lang="es" data-href="../es/" selected>Español</option>
+            <option value="de" lang="de" data-href="../de/">Deutsch</option>
+            <option value="it" lang="it" data-href="../it/">Italiano</option>
+          </select>
+        </label>
+      <a class="btn btn-primary btn-sm nav-cta" href="https://github.com/Yma061/Rosewax" target="_blank" rel="noopener">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+        <span data-i18n="nav.cta">Ver el proyecto en GitHub</span>
+      <span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <span id="contenu" tabindex="-1"></span>
+
+    <!-- 2. Accueil -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow intro d1" data-i18n="hero.eyebrow">Código abierto · Windows y Android</span>
+          <h1 class="intro d1" data-i18n="hero.title">Gestiona tus playlists y escucha tus archivos de audio <span class="grad">sin conexión</span></h1>
+          <p class="lead intro d2" data-i18n="hero.lead">Rosewax es un proyecto de código abierto que combina una aplicación para Windows con una aplicación para Android. Permite organizar archivos de audio autorizados y sincronizarlos en tu red local para escucharlos sin conexión.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary intro d4" href="#installation">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+              <span data-i18n="hero.dl">Descargar para Windows</span>
+            </a>
+            <a class="btn btn-ghost intro d5" href="https://github.com/Yma061/Rosewax" target="_blank" rel="noopener">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+              <span data-i18n="hero.src">Ver el código fuente</span>
+            <span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a>
+          </div>
+          <p class="hero-note intro d5">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+            <span data-i18n="hero.note">Disponible para Windows 10/11 y Android 8.0 o posterior.</span>
+          </p>
+        </div>
+
+        <!-- Visuel : ordinateur → Wi‑Fi → téléphone -->
+        <div class="sync-visual intro d6" role="img" data-i18n-aria="hero.visual" aria-label="Ilustración: el ordenador envía una playlist al teléfono a través del Wi‑Fi local">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 480 394" fill="none">
+            <!-- chemins -->
+            <path id="p1" class="sv-path" d="M150 196 C 190 196, 200 150, 240 150"/>
+            <path id="p2" class="sv-path" d="M240 150 C 280 150, 290 196, 330 196"/>
+            <path class="sv-flow" d="M150 196 C 190 196, 200 150, 240 150 C 280 150, 290 196, 330 196"/>
+
+            <!-- Ordinateur -->
+            <g transform="translate(30 120)">
+              <rect x="0" y="0" width="128" height="88" rx="10" fill="#272730" stroke="#C0C0C0" stroke-opacity=".5" stroke-width="2"/>
+              <rect x="10" y="10" width="108" height="68" rx="5" fill="#1B1B21"/>
+              <rect x="20" y="22" width="40" height="5" rx="2.5" fill="#C0C0C0" opacity=".6"/>
+              <rect x="20" y="36" width="88" height="5" rx="2.5" fill="#E8AEB7" opacity=".85"/>
+              <rect x="20" y="48" width="70" height="5" rx="2.5" fill="#C0C0C0" opacity=".35"/>
+              <rect x="20" y="60" width="78" height="5" rx="2.5" fill="#C0C0C0" opacity=".35"/>
+              <path d="M44 88 L 40 104 H 88 L 84 88" fill="#272730" stroke="#C0C0C0" stroke-opacity=".5" stroke-width="2"/>
+              <text class="sv-label" x="64" y="134" text-anchor="middle" data-i18n="sv.computer">Ordenador</text>
+            </g>
+
+            <!-- Wi-Fi -->
+            <g transform="translate(240 150)">
+              <circle r="38" fill="#1F1F26" stroke="#C0C0C0" stroke-opacity=".2"/>
+              <path class="wifi-arc a3" d="M-22 -2 A 31 31 0 0 1 22 -2"/>
+              <path class="wifi-arc a2" d="M-14 6 A 20 20 0 0 1 14 6"/>
+              <path class="wifi-arc" d="M-6 14 A 8.5 8.5 0 0 1 6 14"/>
+              <circle cx="0" cy="20" r="3.2" fill="#E8AEB7"/>
+              <text class="sv-label" x="0" y="66" text-anchor="middle" data-i18n="sv.wifi">Wi‑Fi local</text>
+            </g>
+
+            <!-- Téléphone -->
+            <g transform="translate(330 92)">
+              <rect x="0" y="0" width="118" height="214" rx="20" fill="#272730" stroke="#C0C0C0" stroke-opacity=".5" stroke-width="2"/>
+              <rect x="9" y="12" width="100" height="190" rx="13" fill="#1B1B21"/>
+              <rect x="44" y="18" width="30" height="5" rx="2.5" fill="#C0C0C0" opacity=".3"/>
+              <rect x="20" y="36" width="44" height="6" rx="3" fill="#F5F3F4" opacity=".85"/>
+              <rect x="20" y="48" width="28" height="4" rx="2" fill="#C0C0C0" opacity=".4"/>
+              <!-- pistes -->
+              <g transform="translate(20 66)">
+                <rect width="78" height="22" rx="6" fill="#272730"/>
+                <rect class="sv-row-fill" width="78" height="22" rx="6" opacity=".18"/>
+                <rect x="7" y="6" width="10" height="10" rx="3" fill="#C0C0C0" opacity=".5"/>
+                <rect x="23" y="9" width="32" height="4" rx="2" fill="#F5F3F4" opacity=".6"/>
+                <path class="sv-check" d="M62 11 l3.5 3.5 L71 8" stroke="#E8AEB7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(20 94)">
+                <rect width="78" height="22" rx="6" fill="#272730"/>
+                <rect class="sv-row-fill r2" width="78" height="22" rx="6" opacity=".18"/>
+                <rect x="7" y="6" width="10" height="10" rx="3" fill="#C0C0C0" opacity=".5"/>
+                <rect x="23" y="9" width="26" height="4" rx="2" fill="#F5F3F4" opacity=".6"/>
+                <path class="sv-check r2" d="M62 11 l3.5 3.5 L71 8" stroke="#E8AEB7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(20 122)">
+                <rect width="78" height="22" rx="6" fill="#272730"/>
+                <rect class="sv-row-fill r3" width="78" height="22" rx="6" opacity=".18"/>
+                <rect x="7" y="6" width="10" height="10" rx="3" fill="#C0C0C0" opacity=".5"/>
+                <rect x="23" y="9" width="36" height="4" rx="2" fill="#F5F3F4" opacity=".6"/>
+                <path class="sv-check r3" d="M62 11 l3.5 3.5 L71 8" stroke="#E8AEB7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(20 150)">
+                <rect width="78" height="22" rx="6" fill="#272730"/>
+                <rect class="sv-row-fill r4" width="78" height="22" rx="6" opacity=".18"/>
+                <rect x="7" y="6" width="10" height="10" rx="3" fill="#C0C0C0" opacity=".5"/>
+                <rect x="23" y="9" width="22" height="4" rx="2" fill="#F5F3F4" opacity=".6"/>
+                <path class="sv-check r4" d="M62 11 l3.5 3.5 L71 8" stroke="#E8AEB7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <!-- mini lecteur -->
+              <circle cx="59" cy="186" r="8" fill="#E8AEB7"/>
+              <path d="M57 182.5 v7 l5.5 -3.5 z" fill="#17171C"/>
+              <text class="sv-label" x="59" y="244" text-anchor="middle" data-i18n="sv.phone">Teléfono</text>
+            </g>
+
+            <!-- paquets animés -->
+            <circle class="sv-packet" r="4.5">
+              <animateMotion dur="3.2s" repeatCount="indefinite" path="M150 196 C 190 196, 200 150, 240 150 C 280 150, 290 196, 330 196"/>
+            </circle>
+            <circle class="sv-packet" r="3" opacity=".6">
+              <animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" path="M150 196 C 190 196, 200 150, 240 150 C 280 150, 290 196, 330 196"/>
+            </circle>
+
+            <!-- étiquette playlist -->
+            <g transform="translate(150 300)">
+              <rect width="180" height="40" rx="20" fill="#272730" stroke="#E8AEB7" stroke-opacity=".35"/>
+              <circle cx="22" cy="20" r="6" fill="#E8AEB7">
+                <animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/>
+              </circle>
+              <text x="38" y="25" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#F5F3F4" data-i18n="sv.sync">Sincronizando…</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Fonctionnalités -->
+    <section id="fonctionnalites">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="feat.kicker">Funciones</p>
+          <h2 data-i18n="feat.title">Todo en un mismo lugar</h2>
+          <p data-i18n="feat.sub">Una aplicación de escritorio para organizar y una aplicación móvil para escuchar.</p>
+        </div>
+        <div class="features">
+          <article class="card reveal">
+            <div class="icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13M3 12h13M3 18h9"/><circle cx="18.5" cy="17.5" r="2.5"/><path d="M21 17.5V9"/></svg></div>
+            <h3 data-i18n="feat.1t">Biblioteca de playlists</h3>
+            <p data-i18n="feat.1d">Encuentra las playlists sincronizadas en la aplicación Android.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a14.5 14.5 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg></div>
+            <h3 data-i18n="feat.2t">Sincronización local</h3>
+            <p data-i18n="feat.2d">Conecta el teléfono y el ordenador en la misma red Wi‑Fi.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/></svg></div>
+            <h3 data-i18n="feat.3t">Reproducción sin conexión</h3>
+            <p data-i18n="feat.3d">Escucha los archivos de tu teléfono sin conexión tras la sincronización.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 20-10-8 10-8zM5 19V5"/></svg></div>
+            <h3 data-i18n="feat.4t">Reproductor integrado</h3>
+            <p data-i18n="feat.4d">Explora los títulos y controla la reproducción desde la aplicación.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Comment ça marche -->
+    <section class="section-alt" id="fonctionnement">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <p class="kicker" data-i18n="how.kicker">¿Cómo funciona?</p>
+          <h2 data-i18n="how.title">Del ordenador al teléfono</h2>
+          <p data-i18n="how.sub">Seis pasos, y todo se queda en tu red local.</p>
+        </div>
+        <div class="steps" id="steps">
+          <div class="steps-track" aria-hidden="true"></div>
+          <div class="steps-progress" aria-hidden="true"></div>
+          <ol class="steps-list">
+          <li class="step">
+            <div class="step-num" aria-hidden="true"></div>
+            <div class="step-body"><h3 data-i18n="step.1t">Instala y abre la aplicación de Windows</h3><p data-i18n="step.1d">Sin instalaciones pesadas: haz doble clic en el programa para abrirlo.</p></div>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true"></div>
+            <div class="step-body"><h3 data-i18n="step.2t">Añade tus archivos de audio</h3><p data-i18n="step.2d">Solo archivos que tengas autorización para usar.</p></div>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true"></div>
+            <div class="step-body"><h3 data-i18n="step.3t">Conéctate a la misma red Wi‑Fi</h3><p data-i18n="step.3d">El ordenador y el teléfono deben estar en la misma red. La interfaz de sincronización se abre en local en <code>localhost:8888</code>.</p></div>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true"></div>
+            <div class="step-body"><h3 data-i18n="step.4t">Busca el ordenador desde Android</h3><p data-i18n="step.4d">En la aplicación, abre «Sync bureau» y luego «Détecter automatiquement».</p></div>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true"></div>
+            <div class="step-body"><h3 data-i18n="step.5t">Elige una playlist y sincronízala</h3><p data-i18n="step.5d">Las pistas se copian en tu teléfono.</p></div>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true"></div>
+            <div class="step-body"><h3 data-i18n="step.6t">Escucha sin conexión</h3><p data-i18n="step.6d">Encuentra los archivos en tu biblioteca, incluso sin conexión.</p></div>
+          </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Téléchargements -->
+    <section id="installation">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="inst.kicker">Instalación</p>
+          <h2 data-i18n="inst.title">Descargar la aplicación</h2>
+          <p data-i18n="inst.sub">Versión actual: <strong>v2.0.0</strong>. Los archivos se publican en la página de versiones de GitHub del proyecto.</p>
+        </div>
+        <div class="downloads">
+          <article class="card dl-card silver reveal">
+            <div class="icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+            <h3>Windows</h3>
+            <p data-i18n="inst.win">Aplicación de escritorio para Windows 10/11.</p>
+            <div class="dl-meta"><span class="pill">Windows 10 / 11</span><span class="pill">Rosewax.exe</span><span class="pill">v2.0.0</span></div>
+            <a class="btn btn-primary" href="https://github.com/Yma061/Rosewax/releases/latest/download/Rosewax.exe">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+              <span data-i18n="hero.dl">Descargar para Windows</span>
+            </a>
+          </article>
+          <article class="card dl-card reveal">
+            <div class="icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
+            <h3>Android</h3>
+            <p data-i18n="inst.and">Aplicación para Android compatible con Android 8.0 o posterior.</p>
+            <div class="dl-meta"><span class="pill">Android 8.0+</span><span class="pill">Rosewax.apk</span><span class="pill">v2.0.0</span></div>
+            <a class="btn btn-primary" href="https://github.com/Yma061/Rosewax/releases/latest/download/Rosewax.apk">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+              <span data-i18n="inst.apk">Descargar el APK</span>
+            </a>
+            <div class="notice" data-i18n="inst.notice"><strong>Instalación fuera de la tienda oficial.</strong> El APK no se distribuye a través de Google Play Store. Instálalo solo si confías en la fuente.<ol><li>Descarga el archivo <code>.apk</code>.</li><li>Permite la instalación desde fuentes desconocidas para la aplicación que uses (navegador o gestor de archivos).</li><li>Abre el archivo e instálalo; después puedes volver a desactivar ese permiso.</li></ol></div>
+          </article>
+        </div>
+        <div class="verify reveal" data-i18n="inst.verify"><strong>Verificar un archivo:</strong> descarga siempre desde la <a href="https://github.com/Yma061/Rosewax/releases" target="_blank" rel="noopener">página oficial de versiones<span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a>. En Windows, puedes calcular la huella con <code>Get-FileHash .\Rosewax.exe -Algorithm SHA256</code> y compararla con la publicada junto a la versión.</div>
+      </div>
+    </section>
+
+    <!-- 6. Captures -->
+    <section class="section-alt" id="captures">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <p class="kicker" data-i18n="shots.kicker">Vista previa</p>
+          <h2 data-i18n="shots.title">Descubre la interfaz</h2>
+          <p data-i18n="shots.sub">Capturas de la aplicación real.</p>
+        </div>
+        <!-- Captures : remplacez le contenu d'un .shot-frame par <img src="captures/xxx.png" alt="…" loading="lazy">
+             Windows (16:10, idéalement 1240×800 ou 1920×1200) : captures/windows-accueil.png, windows-ajout.png,
+             windows-lecture.png, windows-bibliotheque.png
+             Android (portrait) : captures/android-accueil.png, android-bibliotheque.png, android-lecteur.png,
+             android-synchro.png -->
+        <h3 class="shots-group" data-i18n="shots.win">Aplicación de Windows</h3>
+        <div class="shots shots-wide">
+          <div class="shot reveal"><figure>
+            <div class="shot-frame wide"><div><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><span data-i18n="shots.soon">Captura próximamente</span></div></div>
+            <figcaption><strong data-i18n="wshot.1t">Inicio</strong><span data-i18n="wshot.1d">Las acciones principales y la actividad reciente.</span></figcaption>
+          </figure></div>
+          <div class="shot reveal"><figure>
+            <div class="shot-frame wide"><div><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><span data-i18n="shots.soon">Captura próximamente</span></div></div>
+            <figcaption><strong data-i18n="wshot.2t">Añadir una playlist</strong><span data-i18n="wshot.2d">El progreso canción por canción, en directo.</span></figcaption>
+          </figure></div>
+          <div class="shot reveal"><figure>
+            <div class="shot-frame wide"><div><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><span data-i18n="shots.soon">Captura próximamente</span></div></div>
+            <figcaption><strong data-i18n="wshot.3t">Reproduciendo</strong><span data-i18n="wshot.3d">Portada, cola de reproducción, modo aleatorio.</span></figcaption>
+          </figure></div>
+          <div class="shot reveal"><figure>
+            <div class="shot-frame wide"><div><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><span data-i18n="shots.soon">Captura próximamente</span></div></div>
+            <figcaption><strong data-i18n="wshot.4t">Biblioteca</strong><span data-i18n="wshot.4d">Tus playlists y una búsqueda en todas las canciones.</span></figcaption>
+          </figure></div>
+        </div>
+        <h3 class="shots-group" data-i18n="shots.android">Aplicación de Android</h3>
+        <div class="shots">
+          <div class="shot reveal"><figure>
+            <div class="shot-frame"><div><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><span data-i18n="shots.soon">Captura próximamente</span></div></div>
+            <figcaption><strong data-i18n="shot.1t">Inicio</strong><span data-i18n="shot.1d">La pantalla de inicio de la aplicación.</span></figcaption>
+          </figure></div>
+          <div class="shot reveal"><figure>
+            <div class="shot-frame"><div><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><span data-i18n="shots.soon">Captura próximamente</span></div></div>
+            <figcaption><strong data-i18n="shot.2t">Biblioteca</strong><span data-i18n="shot.2d">Todas tus playlists sincronizadas.</span></figcaption>
+          </figure></div>
+          <div class="shot reveal"><figure>
+            <div class="shot-frame"><div><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><span data-i18n="shots.soon">Captura próximamente</span></div></div>
+            <figcaption><strong data-i18n="shot.3t">Reproductor</strong><span data-i18n="shot.3d">Progreso, anterior, pausa, siguiente.</span></figcaption>
+          </figure></div>
+          <div class="shot reveal"><figure>
+            <div class="shot-frame"><div><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg><span data-i18n="shots.soon">Captura próximamente</span></div></div>
+            <figcaption><strong data-i18n="shot.4t">Sincronización</strong><span data-i18n="shot.4d">Detección del PC y elección de la playlist.</span></figcaption>
+          </figure></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Utilisation responsable -->
+    <section id="responsable">
+      <div class="wrap">
+        <div class="responsible reveal">
+          <div class="icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div>
+            <h2 data-i18n="resp.title">Uso responsable</h2>
+            <p data-i18n="resp.p1">Utiliza únicamente archivos y contenidos que te pertenezcan o que tengas autorización para descargar y usar: tus propias creaciones, obras con una licencia adecuada o archivos autorizados por su titular.</p>
+            <p data-i18n="resp.p2">Cada usuario es responsable de respetar los derechos de autor, las condiciones de las plataformas y las leyes aplicables. El proyecto no está afiliado a las plataformas de música o vídeo mencionadas en su código.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="section-alt" id="faq">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <p class="kicker">FAQ</p>
+          <h2 data-i18n="faq.title">Preguntas frecuentes</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary><span data-i18n="faq.q1">¿Qué plataformas son compatibles?</span><span class="chev"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <p class="answer" data-i18n="faq.a1">La aplicación funciona en Windows 10/11 y Android 8.0 o posterior. Para conocer las funciones disponibles en la versión actual, consulta la <a href="https://github.com/Yma061/Rosewax#readme" target="_blank" rel="noopener">documentación del proyecto<span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a>.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q2">¿Funciona la reproducción sin Internet?</span><span class="chev"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <p class="answer" data-i18n="faq.a2">Sí, para los archivos que ya están en el teléfono tras la sincronización.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q3">¿El ordenador y el teléfono deben estar en la misma red Wi‑Fi?</span><span class="chev"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <p class="answer" data-i18n="faq.a3">Sí, la sincronización se basa en la red local: el teléfono detecta el ordenador a través del Wi‑Fi.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q4">¿Es segura la descarga?</span><span class="chev"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <p class="answer" data-i18n="faq.a4">Los archivos los distribuye el responsable del proyecto en GitHub. Como con cualquier programa descargado, comprueba la fuente e instala solo los archivos en los que confíes.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q5">¿Cómo informo de un problema?</span><span class="chev"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <p class="answer" data-i18n="faq.a5">Abre una <a href="https://github.com/Yma061/Rosewax/issues" target="_blank" rel="noopener">issue en GitHub<span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a> indicando tu sistema, la versión de la aplicación y los pasos para reproducir el problema. No incluyas contraseñas, cookies ni datos privados.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Pied de page -->
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a href="#top" class="logo">
+            <span class="logo-mark"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+            Rosewax
+          </a>
+          <small data-i18n="foot.tag">Proyecto de código abierto</small>
+        </div>
+        <ul class="foot-links">
+          <li><a href="https://github.com/Yma061/Rosewax" target="_blank" rel="noopener" data-i18n="foot.src">Código fuente: GitHub<span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a></li>
+          <li><a href="https://github.com/Yma061/Rosewax/issues" target="_blank" rel="noopener" data-i18n="foot.issue">Informar de un problema<span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a></li>
+          <li><a href="https://github.com/Yma061/Rosewax" target="_blank" rel="noopener" data-i18n="foot.license">Licencia<span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a></li>
+          <li><a href="#confidentialite" data-i18n="foot.privacy">Privacidad</a></li>
+        </ul>
+      </div>
+      <p class="disclaimer" id="confidentialite" data-i18n="foot.disclaimer">Este sitio no recopila ningún dato personal. La sincronización se realiza únicamente en tu red local.<br>Este proyecto no está afiliado a los servicios de terceros citados en su documentación.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Changement de langue : chaque langue a sa propre page (/, /en/, /es/…)
+    const langSelect = document.getElementById('lang-select');
+    langSelect.addEventListener('change', () => {
+      const opt = langSelect.selectedOptions[0];
+      try { localStorage.setItem('lang', opt.value); } catch (e) {}
+      let href = opt.dataset.href;
+      if (location.protocol === 'file:') href += 'index.html'; // aperçu local sans serveur
+      location.href = href + location.hash;
+    });
+
+    // Menu mobile
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.getElementById('nav-links');
+    function setMenu(open) {
+      links.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-label', open ? toggle.dataset.labelClose : toggle.dataset.labelOpen);
+    }
+    toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); toggle.focus(); }
+    });
+
+    // Animations SVG (SMIL) : en pause si l'utilisateur préfère réduire les animations
+    const syncSvg = document.querySelector('.sync-visual svg');
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    function applyMotion() {
+      if (!syncSvg || !syncSvg.pauseAnimations) return;
+      if (reduceMotion.matches) { syncSvg.pauseAnimations(); syncSvg.setCurrentTime(1.2); }
+      else syncSvg.unpauseAnimations();
+    }
+    applyMotion();
+    reduceMotion.addEventListener?.('change', applyMotion);
+
+    // Apparition au défilement
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Ligne de progression des étapes
+    const stepsEl = document.getElementById('steps');
+    const progress = stepsEl.querySelector('.steps-progress');
+    const steps = [...stepsEl.querySelectorAll('.step')];
+    let ticking = false;
+    function updateSteps() {
+      const marker = window.innerHeight * 0.6;
+      const rect = stepsEl.getBoundingClientRect();
+      const ratio = Math.min(1, Math.max(0, (marker - rect.top - 24) / (rect.height - 48)));
+      progress.style.transform = `scaleY(${ratio})`;
+      steps.forEach(s => {
+        const num = s.querySelector('.step-num').getBoundingClientRect();
+        s.classList.toggle('active', num.top + num.height / 2 < marker);
+      });
+      ticking = false;
+    }
+    window.addEventListener('scroll', () => {
+      if (!ticking) { requestAnimationFrame(updateSteps); ticking = true; }
+    }, { passive: true });
+    window.addEventListener('resize', updateSteps);
+    updateSteps();
+  </script>
+</body>
+</html>
