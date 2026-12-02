@@ -339,6 +339,8 @@ def build_page(template, lang, t):
     if lang != DEFAULT:
 
         s = s.replace('href="style.css"', 'href="../style.css"')
+        # Captures d'écran : les pages traduites sont un dossier plus bas.
+        s = s.replace('src="captures/', 'src="../captures/')
 
     return s
 
