@@ -1,48 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://example.com/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+    <loc>https://rosewax.fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rosewax.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosewax.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rosewax.fr/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rosewax.fr/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://rosewax.fr/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosewax.fr/"/>
   </url>
   <url>
-    <loc>https://example.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+    <loc>https://rosewax.fr/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rosewax.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosewax.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rosewax.fr/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rosewax.fr/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://rosewax.fr/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosewax.fr/"/>
   </url>
   <url>
-    <loc>https://example.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+    <loc>https://rosewax.fr/es/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rosewax.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosewax.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rosewax.fr/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rosewax.fr/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://rosewax.fr/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosewax.fr/"/>
   </url>
   <url>
-    <loc>https://example.com/de/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+    <loc>https://rosewax.fr/de/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rosewax.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosewax.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rosewax.fr/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rosewax.fr/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://rosewax.fr/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosewax.fr/"/>
   </url>
   <url>
-    <loc>https://example.com/it/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://example.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://example.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>
+    <loc>https://rosewax.fr/it/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rosewax.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosewax.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rosewax.fr/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://rosewax.fr/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://rosewax.fr/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosewax.fr/"/>
   </url>
 </urlset>

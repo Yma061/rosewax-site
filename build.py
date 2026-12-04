@@ -36,7 +36,7 @@ from pathlib import Path
 
 # (avec le "/" final). Relancez ensuite : python build.py
 
-SITE_URL = "https://example.com/"
+SITE_URL = "https://rosewax.fr/"
 
 # ------------------------------------------------------------------
 
