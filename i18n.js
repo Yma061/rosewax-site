@@ -72,19 +72,19 @@ const I18N = {
 
     "feat.1t": "Bibliothèque de playlists",
 
-    "feat.1d": "Retrouvez les playlists synchronisées dans l’application Android.",
+    "feat.1d": "Créez vos propres playlists sur le téléphone, retirez des titres et changez leur ordre.",
 
     "feat.2t": "Synchronisation locale",
 
-    "feat.2d": "Reliez le téléphone et l’ordinateur sur le même réseau Wi‑Fi.",
+    "feat.2d": "Copiez une playlist entière ou seulement les titres choisis, par le Wi‑Fi de la maison.",
 
     "feat.3t": "Lecture hors ligne",
 
-    "feat.3d": "Écoutez les fichiers présents sur votre téléphone sans connexion après synchronisation.",
+    "feat.3d": "Écoutez les titres copiés sans connexion, en qualité réduite si votre téléphone manque de place.",
 
     "feat.4t": "Lecteur intégré",
 
-    "feat.4d": "Parcourez les titres et contrôlez la lecture depuis l’application.",
+    "feat.4d": "Pochettes, lecture aléatoire, répétition, et écoute en Wi‑Fi depuis le PC sans rien copier.",
 
  
 
@@ -112,7 +112,7 @@ const I18N = {
 
     "step.5t": "Choisissez une playlist et synchronisez-la",
 
-    "step.5d": "Les titres sont copiés sur votre téléphone.",
+    "step.5d": "Copiez toute la playlist ou seulement les titres que vous voulez.",
 
     "step.6t": "Écoutez hors ligne",
 
@@ -124,7 +124,7 @@ const I18N = {
 
     "inst.title": "Télécharger l’application",
 
-    "inst.sub": "Version actuelle : <strong>v3.0.0</strong>. Les fichiers sont publiés sur la page des versions GitHub du projet.",
+    "inst.sub": "Version actuelle : <strong>v3.1.0</strong>. Les fichiers sont publiés sur la page des versions GitHub du projet.",
 
     "inst.win": "Application de bureau pour Windows 10/11.",
 
@@ -220,7 +220,7 @@ const I18N = {
 
     "faq.q3": "L’ordinateur et le téléphone doivent-ils être sur le même Wi‑Fi ?",
 
-    "faq.a3": "Oui, la synchronisation repose sur le réseau local : le téléphone détecte l’ordinateur via le Wi‑Fi.",
+    "faq.a3": "Oui, la synchronisation repose sur le réseau local : le téléphone détecte l’ordinateur via le Wi‑Fi. Le téléphone doit être connecté au Wi‑Fi, pas en 4G ou 5G.",
 
     "faq.q4": "Le téléchargement est-il sûr ?",
 
@@ -229,6 +229,10 @@ const I18N = {
     "faq.q5": "Comment signaler un problème ?",
 
     "faq.a5": "Ouvrez une <a href=\"https://github.com/Yma061/Rosewax/issues\" target=\"_blank\" rel=\"noopener\">issue sur GitHub</a> en indiquant votre système, la version de l’application et les étapes pour reproduire le problème. N’incluez pas de mots de passe, cookies ou données privées.",
+
+    "faq.q6": "Mon téléphone manque de place, que faire ?",
+
+    "faq.a6": "Dans les réglages de l’app Android, choisissez une qualité réduite (128 ou 96 kbps) : les titres prennent environ un tiers ou moitié moins de place. Vous pouvez aussi ne copier que certains titres, ou écouter une playlist en Wi‑Fi depuis le PC sans rien copier.",
 
  
 
@@ -310,19 +314,19 @@ const I18N = {
 
     "feat.1t": "Playlist library",
 
-    "feat.1d": "Find your synced playlists in the Android app.",
+    "feat.1d": "Create your own playlists on the phone, remove tracks and change their order.",
 
     "feat.2t": "Local sync",
 
-    "feat.2d": "Connect your phone and computer on the same Wi‑Fi network.",
+    "feat.2d": "Copy a whole playlist or only the tracks you pick, over your home Wi‑Fi.",
 
     "feat.3t": "Offline playback",
 
-    "feat.3d": "Listen to the files on your phone without a connection once they are synced.",
+    "feat.3d": "Listen to copied tracks without a connection, in a lighter quality if your phone is short on space.",
 
     "feat.4t": "Built-in player",
 
-    "feat.4d": "Browse tracks and control playback from within the app.",
+    "feat.4d": "Cover art, shuffle, repeat, and Wi‑Fi listening from the PC without copying anything.",
 
  
 
@@ -350,7 +354,7 @@ const I18N = {
 
     "step.5t": "Pick a playlist and sync it",
 
-    "step.5d": "The tracks are copied to your phone.",
+    "step.5d": "Copy the whole playlist or only the tracks you want.",
 
     "step.6t": "Listen offline",
 
@@ -362,7 +366,7 @@ const I18N = {
 
     "inst.title": "Download the app",
 
-    "inst.sub": "Current version: <strong>v3.0.0</strong>. Files are published on the project’s GitHub releases page.",
+    "inst.sub": "Current version: <strong>v3.1.0</strong>. Files are published on the project’s GitHub releases page.",
 
     "inst.win": "Desktop app for Windows 10/11.",
 
@@ -458,7 +462,7 @@ const I18N = {
 
     "faq.q3": "Do the computer and the phone need to be on the same Wi‑Fi?",
 
-    "faq.a3": "Yes, syncing relies on the local network: the phone detects the computer over Wi‑Fi.",
+    "faq.a3": "Yes, syncing relies on the local network: the phone detects the computer over Wi‑Fi. The phone must be on Wi‑Fi, not on 4G or 5G.",
 
     "faq.q4": "Is the download safe?",
 
@@ -467,6 +471,10 @@ const I18N = {
     "faq.q5": "How do I report a problem?",
 
     "faq.a5": "Open an <a href=\"https://github.com/Yma061/Rosewax/issues\" target=\"_blank\" rel=\"noopener\">issue on GitHub</a> with your system, the app version and the steps to reproduce the problem. Do not include passwords, cookies or private data.",
+
+    "faq.q6": "My phone is short on space, what can I do?",
+
+    "faq.a6": "In the Android app’s settings, pick a lighter quality (128 or 96 kbps): tracks take about a third or half less space. You can also copy only some tracks, or listen to a playlist over Wi‑Fi from the PC without copying anything.",
 
  
 
@@ -548,19 +556,19 @@ const I18N = {
 
     "feat.1t": "Biblioteca de playlists",
 
-    "feat.1d": "Encuentra las playlists sincronizadas en la aplicación Android.",
+    "feat.1d": "Crea tus propias playlists en el teléfono, quita canciones y cambia su orden.",
 
     "feat.2t": "Sincronización local",
 
-    "feat.2d": "Conecta el teléfono y el ordenador en la misma red Wi‑Fi.",
+    "feat.2d": "Copia una playlist entera o solo las canciones que elijas, por el Wi‑Fi de casa.",
 
     "feat.3t": "Reproducción sin conexión",
 
-    "feat.3d": "Escucha los archivos de tu teléfono sin conexión tras la sincronización.",
+    "feat.3d": "Escucha las canciones copiadas sin conexión, en calidad reducida si tu teléfono va justo de espacio.",
 
     "feat.4t": "Reproductor integrado",
 
-    "feat.4d": "Explora los títulos y controla la reproducción desde la aplicación.",
+    "feat.4d": "Portadas, aleatorio, repetición y escucha por Wi‑Fi desde el PC sin copiar nada.",
 
  
 
@@ -588,7 +596,7 @@ const I18N = {
 
     "step.5t": "Elige una playlist y sincronízala",
 
-    "step.5d": "Las pistas se copian en tu teléfono.",
+    "step.5d": "Copia toda la playlist o solo las canciones que quieras.",
 
     "step.6t": "Escucha sin conexión",
 
@@ -600,7 +608,7 @@ const I18N = {
 
     "inst.title": "Descargar la aplicación",
 
-    "inst.sub": "Versión actual: <strong>v3.0.0</strong>. Los archivos se publican en la página de versiones de GitHub del proyecto.",
+    "inst.sub": "Versión actual: <strong>v3.1.0</strong>. Los archivos se publican en la página de versiones de GitHub del proyecto.",
 
     "inst.win": "Aplicación de escritorio para Windows 10/11.",
 
@@ -696,7 +704,7 @@ const I18N = {
 
     "faq.q3": "¿El ordenador y el teléfono deben estar en la misma red Wi‑Fi?",
 
-    "faq.a3": "Sí, la sincronización se basa en la red local: el teléfono detecta el ordenador a través del Wi‑Fi.",
+    "faq.a3": "Sí, la sincronización se basa en la red local: el teléfono detecta el ordenador a través del Wi‑Fi. El teléfono debe estar conectado al Wi‑Fi, no en 4G o 5G.",
 
     "faq.q4": "¿Es segura la descarga?",
 
@@ -705,6 +713,10 @@ const I18N = {
     "faq.q5": "¿Cómo informo de un problema?",
 
     "faq.a5": "Abre una <a href=\"https://github.com/Yma061/Rosewax/issues\" target=\"_blank\" rel=\"noopener\">issue en GitHub</a> indicando tu sistema, la versión de la aplicación y los pasos para reproducir el problema. No incluyas contraseñas, cookies ni datos privados.",
+
+    "faq.q6": "Mi teléfono no tiene espacio, ¿qué hago?",
+
+    "faq.a6": "En los ajustes de la app Android, elige una calidad reducida (128 o 96 kbps): las canciones ocupan aproximadamente un tercio o la mitad menos. También puedes copiar solo algunas canciones, o escuchar una playlist por Wi‑Fi desde el PC sin copiar nada.",
 
  
 
@@ -786,19 +798,19 @@ const I18N = {
 
     "feat.1t": "Playlist-Bibliothek",
 
-    "feat.1d": "Finde deine synchronisierten Playlists in der Android-App.",
+    "feat.1d": "Erstelle eigene Playlists auf dem Smartphone, entferne Titel und ändere ihre Reihenfolge.",
 
     "feat.2t": "Lokale Synchronisierung",
 
-    "feat.2d": "Verbinde Smartphone und Computer im selben WLAN.",
+    "feat.2d": "Kopiere eine ganze Playlist oder nur ausgewählte Titel über dein WLAN zu Hause.",
 
     "feat.3t": "Offline-Wiedergabe",
 
-    "feat.3d": "Höre die Dateien auf deinem Smartphone nach der Synchronisierung ohne Verbindung.",
+    "feat.3d": "Höre kopierte Titel ohne Verbindung, in geringerer Qualität, wenn dein Smartphone wenig Speicher hat.",
 
     "feat.4t": "Integrierter Player",
 
-    "feat.4d": "Durchsuche Titel und steuere die Wiedergabe direkt in der App.",
+    "feat.4d": "Cover, Zufallswiedergabe, Wiederholen und Hören per WLAN vom PC, ohne etwas zu kopieren.",
 
  
 
@@ -826,7 +838,7 @@ const I18N = {
 
     "step.5t": "Playlist auswählen und synchronisieren",
 
-    "step.5d": "Die Titel werden auf dein Smartphone kopiert.",
+    "step.5d": "Kopiere die ganze Playlist oder nur die Titel, die du möchtest.",
 
     "step.6t": "Offline hören",
 
@@ -838,7 +850,7 @@ const I18N = {
 
     "inst.title": "App herunterladen",
 
-    "inst.sub": "Aktuelle Version: <strong>v3.0.0</strong>. Die Dateien werden auf der GitHub-Release-Seite des Projekts veröffentlicht.",
+    "inst.sub": "Aktuelle Version: <strong>v3.1.0</strong>. Die Dateien werden auf der GitHub-Release-Seite des Projekts veröffentlicht.",
 
     "inst.win": "Desktop-App für Windows 10/11.",
 
@@ -934,7 +946,7 @@ const I18N = {
 
     "faq.q3": "Müssen Computer und Smartphone im selben WLAN sein?",
 
-    "faq.a3": "Ja, die Synchronisierung läuft über das lokale Netzwerk: Das Smartphone erkennt den Computer über das WLAN.",
+    "faq.a3": "Ja, die Synchronisierung läuft über das lokale Netzwerk: Das Smartphone erkennt den Computer über das WLAN. Das Smartphone muss im WLAN sein, nicht im 4G- oder 5G-Netz.",
 
     "faq.q4": "Ist der Download sicher?",
 
@@ -943,6 +955,10 @@ const I18N = {
     "faq.q5": "Wie melde ich ein Problem?",
 
     "faq.a5": "Eröffne ein <a href=\"https://github.com/Yma061/Rosewax/issues\" target=\"_blank\" rel=\"noopener\">Issue auf GitHub</a> mit deinem System, der App-Version und den Schritten zur Reproduktion. Gib keine Passwörter, Cookies oder privaten Daten an.",
+
+    "faq.q6": "Mein Smartphone hat zu wenig Speicher, was tun?",
+
+    "faq.a6": "Wähle in den Einstellungen der Android-App eine geringere Qualität (128 oder 96 kbps): Die Titel brauchen etwa ein Drittel bzw. die Hälfte weniger Platz. Du kannst auch nur einige Titel kopieren oder eine Playlist per WLAN vom PC hören, ohne etwas zu kopieren.",
 
  
 
@@ -1024,19 +1040,19 @@ const I18N = {
 
     "feat.1t": "Libreria di playlist",
 
-    "feat.1d": "Ritrova le playlist sincronizzate nell’app Android.",
+    "feat.1d": "Crea le tue playlist sul telefono, togli brani e cambia il loro ordine.",
 
     "feat.2t": "Sincronizzazione locale",
 
-    "feat.2d": "Collega telefono e computer alla stessa rete Wi‑Fi.",
+    "feat.2d": "Copia una playlist intera o solo i brani scelti, tramite il Wi‑Fi di casa.",
 
     "feat.3t": "Ascolto offline",
 
-    "feat.3d": "Ascolta i file presenti sul telefono senza connessione dopo la sincronizzazione.",
+    "feat.3d": "Ascolta i brani copiati senza connessione, in qualità ridotta se il telefono ha poco spazio.",
 
     "feat.4t": "Lettore integrato",
 
-    "feat.4d": "Sfoglia i brani e controlla la riproduzione dall’app.",
+    "feat.4d": "Copertine, riproduzione casuale, ripetizione e ascolto in Wi‑Fi dal PC senza copiare nulla.",
 
  
 
@@ -1064,7 +1080,7 @@ const I18N = {
 
     "step.5t": "Scegli una playlist e sincronizzala",
 
-    "step.5d": "I brani vengono copiati sul telefono.",
+    "step.5d": "Copia tutta la playlist o solo i brani che vuoi.",
 
     "step.6t": "Ascolta offline",
 
@@ -1076,7 +1092,7 @@ const I18N = {
 
     "inst.title": "Scarica l’app",
 
-    "inst.sub": "Versione attuale: <strong>v3.0.0</strong>. I file sono pubblicati nella pagina delle release GitHub del progetto.",
+    "inst.sub": "Versione attuale: <strong>v3.1.0</strong>. I file sono pubblicati nella pagina delle release GitHub del progetto.",
 
     "inst.win": "App desktop per Windows 10/11.",
 
@@ -1172,7 +1188,7 @@ const I18N = {
 
     "faq.q3": "Computer e telefono devono essere sulla stessa rete Wi‑Fi?",
 
-    "faq.a3": "Sì, la sincronizzazione si basa sulla rete locale: il telefono rileva il computer tramite il Wi‑Fi.",
+    "faq.a3": "Sì, la sincronizzazione si basa sulla rete locale: il telefono rileva il computer tramite il Wi‑Fi. Il telefono deve essere connesso al Wi‑Fi, non in 4G o 5G.",
 
     "faq.q4": "Il download è sicuro?",
 
@@ -1181,6 +1197,10 @@ const I18N = {
     "faq.q5": "Come segnalo un problema?",
 
     "faq.a5": "Apri una <a href=\"https://github.com/Yma061/Rosewax/issues\" target=\"_blank\" rel=\"noopener\">issue su GitHub</a> indicando il tuo sistema, la versione dell’app e i passaggi per riprodurre il problema. Non includere password, cookie o dati privati.",
+
+    "faq.q6": "Il mio telefono ha poco spazio, cosa faccio?",
+
+    "faq.a6": "Nelle impostazioni dell’app Android, scegli una qualità ridotta (128 o 96 kbps): i brani occupano circa un terzo o la metà di spazio in meno. Puoi anche copiare solo alcuni brani, o ascoltare una playlist in Wi‑Fi dal PC senza copiare nulla.",
 
  
 

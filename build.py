@@ -60,7 +60,7 @@ LANGS = {
 
 }
 
-VERSION = "3.0.0"
+VERSION = "3.1.0"
 
 REPO = "https://github.com/Yma061/Rosewax"
 
