@@ -266,7 +266,7 @@ code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-siz
 .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .shot figure { margin: 0; }
 .shot-frame {
-  aspect-ratio: 9 / 17; border-radius: 22px; border: 1px solid var(--line);
+  aspect-ratio: 9 / 20; border-radius: 22px; border: 1px solid var(--line);
   background: repeating-linear-gradient(135deg, var(--bg-2) 0 12px, #1C1C23 12px 24px);
   display: grid; place-items: center; text-align: center; padding: 16px;
   color: var(--muted); font-size: 13px; overflow: hidden;

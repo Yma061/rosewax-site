@@ -108,7 +108,7 @@ const I18N = {
 
     "step.4t": "Recherchez l’ordinateur depuis Android",
 
-    "step.4d": "Dans l’application, ouvrez « Sync bureau » puis « Détecter automatiquement ».",
+    "step.4d": "Dans l’application, ouvrez l’onglet « Synchro » : l’ordinateur est trouvé automatiquement.",
 
     "step.5t": "Choisissez une playlist et synchronisez-la",
 
@@ -146,21 +146,21 @@ const I18N = {
 
     "shots.soon": "Capture à venir",
 
-    "shot.1t": "Accueil",
+    "shot.1t": "Bienvenue",
 
-    "shot.1d": "L’écran de démarrage de l’application.",
+    "shot.1d": "La présentation au premier lancement.",
 
     "shot.2t": "Bibliothèque",
 
-    "shot.2d": "Toutes vos playlists synchronisées.",
+    "shot.2d": "Vos playlists synchronisées, avec leurs pochettes.",
 
     "shot.3t": "Lecteur",
 
-    "shot.3d": "Progression, précédent, pause, suivant.",
+    "shot.3d": "Pochette, aléatoire et répétition.",
 
     "shot.4t": "Synchronisation",
 
-    "shot.4d": "Détection du PC et choix de la playlist.",
+    "shot.4d": "Le PC est trouvé tout seul, il reste à choisir les playlists.",
 
     "shots.win": "Application Windows",
 
@@ -189,6 +189,14 @@ const I18N = {
     "wshot.3a": "Écran En lecture de Rosewax avec la pochette et la file d’attente",
 
     "wshot.4a": "Bibliothèque de playlists de Rosewax",
+
+    "shot.1a": "Écran de bienvenue de Rosewax sur Android, avec le chat aux écouteurs",
+
+    "shot.2a": "Bibliothèque de playlists de Rosewax sur Android",
+
+    "shot.3a": "Lecteur de Rosewax sur Android, avec la pochette du titre en cours",
+
+    "shot.4a": "Écran de synchronisation de Rosewax sur Android, connecté au PC",
 
  
 
@@ -338,7 +346,7 @@ const I18N = {
 
     "step.4t": "Find the computer from Android",
 
-    "step.4d": "In the app, open “Sync bureau” then “Détecter automatiquement”.",
+    "step.4d": "In the app, open the “Sync” tab: your computer is found automatically.",
 
     "step.5t": "Pick a playlist and sync it",
 
@@ -376,21 +384,21 @@ const I18N = {
 
     "shots.soon": "Screenshot coming soon",
 
-    "shot.1t": "Home",
+    "shot.1t": "Welcome",
 
-    "shot.1d": "The app’s start screen.",
+    "shot.1d": "The introduction on first launch.",
 
     "shot.2t": "Library",
 
-    "shot.2d": "All your synced playlists.",
+    "shot.2d": "Your synced playlists, with their cover art.",
 
     "shot.3t": "Player",
 
-    "shot.3d": "Progress, previous, pause, next.",
+    "shot.3d": "Cover art, shuffle and repeat.",
 
     "shot.4t": "Sync",
 
-    "shot.4d": "PC detection and playlist selection.",
+    "shot.4d": "Your PC is found automatically, just pick the playlists.",
 
     "shots.win": "Windows app",
 
@@ -419,6 +427,14 @@ const I18N = {
     "wshot.3a": "Rosewax Now playing screen with cover art and queue",
 
     "wshot.4a": "Rosewax playlist library",
+
+    "shot.1a": "Rosewax welcome screen on Android, with the cat wearing earphones",
+
+    "shot.2a": "Rosewax playlist library on Android",
+
+    "shot.3a": "Rosewax player on Android, with the current track’s cover art",
+
+    "shot.4a": "Rosewax sync screen on Android, connected to the PC",
 
  
 
@@ -568,7 +584,7 @@ const I18N = {
 
     "step.4t": "Busca el ordenador desde Android",
 
-    "step.4d": "En la aplicación, abre «Sync bureau» y luego «Détecter automatiquement».",
+    "step.4d": "En la aplicación, abre la pestaña «Sync»: el ordenador se detecta automáticamente.",
 
     "step.5t": "Elige una playlist y sincronízala",
 
@@ -606,21 +622,21 @@ const I18N = {
 
     "shots.soon": "Captura próximamente",
 
-    "shot.1t": "Inicio",
+    "shot.1t": "Bienvenida",
 
-    "shot.1d": "La pantalla de inicio de la aplicación.",
+    "shot.1d": "La presentación en el primer inicio.",
 
     "shot.2t": "Biblioteca",
 
-    "shot.2d": "Todas tus playlists sincronizadas.",
+    "shot.2d": "Tus playlists sincronizadas, con sus portadas.",
 
     "shot.3t": "Reproductor",
 
-    "shot.3d": "Progreso, anterior, pausa, siguiente.",
+    "shot.3d": "Portada, aleatorio y repetición.",
 
     "shot.4t": "Sincronización",
 
-    "shot.4d": "Detección del PC y elección de la playlist.",
+    "shot.4d": "El PC se detecta solo, solo queda elegir las playlists.",
 
     "shots.win": "Aplicación de Windows",
 
@@ -649,6 +665,14 @@ const I18N = {
     "wshot.3a": "Pantalla de reproducción de Rosewax con portada y cola",
 
     "wshot.4a": "Biblioteca de playlists de Rosewax",
+
+    "shot.1a": "Pantalla de bienvenida de Rosewax en Android, con el gato con auriculares",
+
+    "shot.2a": "Biblioteca de playlists de Rosewax en Android",
+
+    "shot.3a": "Reproductor de Rosewax en Android, con la portada de la canción actual",
+
+    "shot.4a": "Pantalla de sincronización de Rosewax en Android, conectada al PC",
 
  
 
@@ -798,7 +822,7 @@ const I18N = {
 
     "step.4t": "Computer in Android suchen",
 
-    "step.4d": "Öffne in der App „Sync bureau“ und dann „Détecter automatiquement“.",
+    "step.4d": "Öffne in der App den Tab „Sync“: Der Computer wird automatisch gefunden.",
 
     "step.5t": "Playlist auswählen und synchronisieren",
 
@@ -836,21 +860,21 @@ const I18N = {
 
     "shots.soon": "Screenshot folgt",
 
-    "shot.1t": "Startseite",
+    "shot.1t": "Willkommen",
 
-    "shot.1d": "Der Startbildschirm der App.",
+    "shot.1d": "Die Einführung beim ersten Start.",
 
     "shot.2t": "Bibliothek",
 
-    "shot.2d": "Alle deine synchronisierten Playlists.",
+    "shot.2d": "Deine synchronisierten Playlists mit ihren Covern.",
 
     "shot.3t": "Player",
 
-    "shot.3d": "Fortschritt, zurück, Pause, weiter.",
+    "shot.3d": "Cover, Zufallswiedergabe und Wiederholen.",
 
     "shot.4t": "Synchronisierung",
 
-    "shot.4d": "PC-Erkennung und Playlist-Auswahl.",
+    "shot.4d": "Der PC wird automatisch gefunden, du wählst nur die Playlists.",
 
     "shots.win": "Windows-App",
 
@@ -879,6 +903,14 @@ const I18N = {
     "wshot.3a": "Rosewax-Wiedergabe mit Cover und Warteschlange",
 
     "wshot.4a": "Rosewax-Playlist-Bibliothek",
+
+    "shot.1a": "Willkommensbildschirm von Rosewax auf Android mit der Katze mit Kopfhörern",
+
+    "shot.2a": "Playlist-Bibliothek von Rosewax auf Android",
+
+    "shot.3a": "Player von Rosewax auf Android mit dem Cover des aktuellen Titels",
+
+    "shot.4a": "Synchronisierungsbildschirm von Rosewax auf Android, mit dem PC verbunden",
 
  
 
@@ -1028,7 +1060,7 @@ const I18N = {
 
     "step.4t": "Cerca il computer da Android",
 
-    "step.4d": "Nell’app, apri «Sync bureau» e poi «Détecter automatiquement».",
+    "step.4d": "Nell’app, apri la scheda «Sync»: il computer viene trovato automaticamente.",
 
     "step.5t": "Scegli una playlist e sincronizzala",
 
@@ -1066,21 +1098,21 @@ const I18N = {
 
     "shots.soon": "Schermata in arrivo",
 
-    "shot.1t": "Home",
+    "shot.1t": "Benvenuto",
 
-    "shot.1d": "La schermata iniziale dell’app.",
+    "shot.1d": "La presentazione al primo avvio.",
 
     "shot.2t": "Libreria",
 
-    "shot.2d": "Tutte le tue playlist sincronizzate.",
+    "shot.2d": "Le tue playlist sincronizzate, con le copertine.",
 
     "shot.3t": "Lettore",
 
-    "shot.3d": "Avanzamento, precedente, pausa, successivo.",
+    "shot.3d": "Copertina, riproduzione casuale e ripetizione.",
 
     "shot.4t": "Sincronizzazione",
 
-    "shot.4d": "Rilevamento del PC e scelta della playlist.",
+    "shot.4d": "Il PC viene trovato da solo, basta scegliere le playlist.",
 
     "shots.win": "App per Windows",
 
@@ -1109,6 +1141,14 @@ const I18N = {
     "wshot.3a": "Schermata In riproduzione di Rosewax con copertina e coda",
 
     "wshot.4a": "Libreria di playlist di Rosewax",
+
+    "shot.1a": "Schermata di benvenuto di Rosewax su Android, con il gatto con gli auricolari",
+
+    "shot.2a": "Libreria di playlist di Rosewax su Android",
+
+    "shot.3a": "Lettore di Rosewax su Android, con la copertina del brano in corso",
+
+    "shot.4a": "Schermata di sincronizzazione di Rosewax su Android, collegata al PC",
 
  
 
