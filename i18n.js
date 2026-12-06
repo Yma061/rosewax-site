@@ -124,7 +124,7 @@ const I18N = {
 
     "inst.title": "Télécharger l’application",
 
-    "inst.sub": "Version actuelle : <strong>v2.0.0</strong>. Les fichiers sont publiés sur la page des versions GitHub du projet.",
+    "inst.sub": "Version actuelle : <strong>v3.0.0</strong>. Les fichiers sont publiés sur la page des versions GitHub du projet.",
 
     "inst.win": "Application de bureau pour Windows 10/11.",
 
@@ -354,7 +354,7 @@ const I18N = {
 
     "inst.title": "Download the app",
 
-    "inst.sub": "Current version: <strong>v2.0.0</strong>. Files are published on the project’s GitHub releases page.",
+    "inst.sub": "Current version: <strong>v3.0.0</strong>. Files are published on the project’s GitHub releases page.",
 
     "inst.win": "Desktop app for Windows 10/11.",
 
@@ -584,7 +584,7 @@ const I18N = {
 
     "inst.title": "Descargar la aplicación",
 
-    "inst.sub": "Versión actual: <strong>v2.0.0</strong>. Los archivos se publican en la página de versiones de GitHub del proyecto.",
+    "inst.sub": "Versión actual: <strong>v3.0.0</strong>. Los archivos se publican en la página de versiones de GitHub del proyecto.",
 
     "inst.win": "Aplicación de escritorio para Windows 10/11.",
 
@@ -814,7 +814,7 @@ const I18N = {
 
     "inst.title": "App herunterladen",
 
-    "inst.sub": "Aktuelle Version: <strong>v2.0.0</strong>. Die Dateien werden auf der GitHub-Release-Seite des Projekts veröffentlicht.",
+    "inst.sub": "Aktuelle Version: <strong>v3.0.0</strong>. Die Dateien werden auf der GitHub-Release-Seite des Projekts veröffentlicht.",
 
     "inst.win": "Desktop-App für Windows 10/11.",
 
@@ -1044,7 +1044,7 @@ const I18N = {
 
     "inst.title": "Scarica l’app",
 
-    "inst.sub": "Versione attuale: <strong>v2.0.0</strong>. I file sono pubblicati nella pagina delle release GitHub del progetto.",
+    "inst.sub": "Versione attuale: <strong>v3.0.0</strong>. I file sono pubblicati nella pagina delle release GitHub del progetto.",
 
     "inst.win": "App desktop per Windows 10/11.",
 

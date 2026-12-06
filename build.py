@@ -60,7 +60,7 @@ LANGS = {
 
 }
 
-VERSION = "2.0.0"
+VERSION = "3.0.0"
 
 REPO = "https://github.com/Yma061/Rosewax"
 
@@ -262,9 +262,17 @@ def seo_block(lang, t):
 
     lines += [
 
-        '<!-- À ajouter quand l\'image existera (1200×630 px) : <meta property="og:image" content="https://…/apercu.png"> -->',
+        f'<meta property="og:image" content="{SITE_URL}img/apercu.png">',
 
-        '<meta name="twitter:card" content="summary">',
+        '<meta property="og:image:width" content="1200">',
+
+        '<meta property="og:image:height" content="630">',
+
+        '<meta property="og:image:alt" content="Rosewax">',
+
+        '<meta name="twitter:card" content="summary_large_image">',
+
+        f'<meta name="twitter:image" content="{SITE_URL}img/apercu.png">',
 
     ]
 
@@ -341,6 +349,10 @@ def build_page(template, lang, t):
         s = s.replace('href="style.css"', 'href="../style.css"')
         # Captures d'écran : les pages traduites sont un dossier plus bas.
         s = s.replace('src="captures/', 'src="../captures/')
+
+        # Logo, favicon : même chose pour le dossier img/.
+
+        s = s.replace('="img/', '="../img/')
 
     return s
 
