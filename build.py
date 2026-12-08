@@ -354,6 +354,8 @@ def build_page(template, lang, t):
 
         s = s.replace('="img/', '="../img/')
 
+        s = s.replace('="fonts/', '="../fonts/')
+
     return s
 
  

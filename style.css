@@ -1,4 +1,13 @@
 
+/* Inter (licence SIL OFL, fonts/OFL.txt), servie par le site lui-même. */
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-wght.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --silver: #C0C0C0;
   --rose: #E8AEB7;
