@@ -246,6 +246,8 @@ const I18N = {
 
     "foot.privacy": "Confidentialité",
 
+    "foot.logo": "Logo par @44_emmy.b",
+
     "foot.disclaimer": "Ce site ne collecte aucune donnée personnelle. La synchronisation s’effectue uniquement sur votre réseau local.<br>Ce projet n’est pas affilié aux services tiers cités dans sa documentation."
 
   },
@@ -487,6 +489,8 @@ const I18N = {
     "foot.license": "License",
 
     "foot.privacy": "Privacy",
+
+    "foot.logo": "Logo by @44_emmy.b",
 
     "foot.disclaimer": "This site does not collect any personal data. Syncing happens only on your local network.<br>This project is not affiliated with the third-party services mentioned in its documentation."
 
@@ -730,6 +734,8 @@ const I18N = {
 
     "foot.privacy": "Privacidad",
 
+    "foot.logo": "Logo de @44_emmy.b",
+
     "foot.disclaimer": "Este sitio no recopila ningún dato personal. La sincronización se realiza únicamente en tu red local.<br>Este proyecto no está afiliado a los servicios de terceros citados en su documentación."
 
   },
@@ -972,6 +978,8 @@ const I18N = {
 
     "foot.privacy": "Datenschutz",
 
+    "foot.logo": "Logo von @44_emmy.b",
+
     "foot.disclaimer": "Diese Website erhebt keine personenbezogenen Daten. Die Synchronisierung erfolgt ausschließlich in deinem lokalen Netzwerk.<br>Dieses Projekt ist nicht mit den in seiner Dokumentation genannten Drittanbietern verbunden."
 
   },
@@ -1213,6 +1221,8 @@ const I18N = {
     "foot.license": "Licenza",
 
     "foot.privacy": "Privacy",
+
+    "foot.logo": "Logo di @44_emmy.b",
 
     "foot.disclaimer": "Questo sito non raccoglie alcun dato personale. La sincronizzazione avviene esclusivamente sulla tua rete locale.<br>Questo progetto non è affiliato ai servizi di terze parti citati nella sua documentazione."
 
