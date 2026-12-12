@@ -1,0 +1,5 @@
+Contact: https://github.com/Yma061/Rosewax/security/advisories/new
+Policy: https://github.com/Yma061/Rosewax/security/policy
+Preferred-Languages: fr, en
+Canonical: https://rosewax.fr/.well-known/security.txt
+Expires: 2027-12-12T00:00:00.000Z
