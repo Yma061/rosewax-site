@@ -324,6 +324,29 @@
             <div class="notice" data-i18n="inst.notice"><strong>Instalación fuera de la tienda oficial.</strong> El APK no se distribuye a través de Google Play Store. Instálalo solo si confías en la fuente.<ol><li>Descarga el archivo <code>.apk</code>.</li><li>Permite la instalación desde fuentes desconocidas para la aplicación que uses (navegador o gestor de archivos).</li><li>Abre el archivo e instálalo; después puedes volver a desactivar ese permiso.</li></ol></div>
           </article>
         </div>
+        <article class="card ios-card reveal" id="iphone">
+          <div class="ios-head">
+            <div class="icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 5h3"/></svg></div>
+            <div>
+              <h3 data-i18n="ios.title">iPhone y iPad</h3>
+              <p data-i18n="ios.intro">No hay aplicación para iOS: en el iPhone, usa el reproductor web en casa y copia tus playlists al teléfono para escucharlas en cualquier lugar.</p>
+            </div>
+          </div>
+          <div class="ios-ways">
+            <div class="ios-way">
+              <h4 data-i18n="ios.webt">En casa: el reproductor web</h4>
+              <div data-i18n="ios.webd"><p>En Rosewax en el PC, abre <strong>Phone sync</strong> y escanea el código QR con la cámara del iPhone.</p><p>Carátulas, búsqueda, modo aleatorio y controles en la pantalla bloqueada. Toca <strong>Compartir → Añadir a pantalla de inicio</strong> para abrirlo como una app.</p><p class="ios-note">El iPhone debe estar en la misma red Wi-Fi que el PC (no en 4G/5G).</p></div>
+            </div>
+            <div class="ios-way">
+              <h4 data-i18n="ios.vlct">En cualquier lugar: con VLC (gratis)</h4>
+              <div data-i18n="ios.vlcd"><ol><li>Instala <strong>VLC</strong> desde el App Store.</li><li>En VLC, pestaña <strong>Red</strong>, activa <strong>Compartir vía Wi-Fi</strong>: aparece una dirección.</li><li>Abre esa dirección en el navegador del PC y arrastra los MP3 de la carpeta de la playlist (<code>C:\Users\&lt;tú&gt;\Rosewax</code>).</li><li>Las canciones quedan en el iPhone: escúchalas en VLC, incluso sin conexión.</li></ol></div>
+            </div>
+            <div class="ios-way">
+              <h4 data-i18n="ios.applet">En la app Música: con cable</h4>
+              <div data-i18n="ios.appled"><ol><li>En el PC, instala <strong>Apple Music</strong> y <strong>Dispositivos Apple</strong> desde Microsoft Store.</li><li>En Apple Music, importa la carpeta de la playlist (<strong>Archivo → Importar</strong>).</li><li>Conecta el iPhone, abre Dispositivos Apple y luego <strong>Música → Sincronizar</strong>.</li></ol><p class="ios-note">No funciona si la sincronización de la biblioteca de iCloud está activada en el iPhone.</p></div>
+            </div>
+          </div>
+        </article>
         <div class="verify reveal" data-i18n="inst.verify"><strong>Verificar un archivo:</strong> descarga siempre desde la <a href="https://github.com/Yma061/Rosewax/releases" target="_blank" rel="noopener">página oficial de versiones<span class="sr-only newtab-hint"> (se abre en una nueva pestaña)</span></a>. En Windows, puedes calcular la huella con <code>Get-FileHash .\Rosewax.exe -Algorithm SHA256</code> y compararla con la publicada junto a la versión.</div>
       </div>
     </section>

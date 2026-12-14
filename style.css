@@ -344,3 +344,23 @@ footer { border-top: 1px solid var(--line); padding: 48px 0 40px; margin-top: 40
   .intro, .js .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+/* ---------- iPhone ---------- */
+.ios-card { margin-top: 24px; padding: 32px; scroll-margin-top: 90px; }
+.ios-card:hover { transform: none; }
+.ios-head { display: flex; gap: 18px; align-items: flex-start; margin-bottom: 24px; }
+.ios-head .icon { width: 56px; height: 56px; border-radius: 14px; flex-shrink: 0; }
+.ios-head .icon svg { width: 26px; height: 26px; }
+.ios-head h3 { font-size: 22px; margin: 0 0 6px; }
+.ios-head p { margin: 0; color: var(--muted); }
+.ios-ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.ios-way { background: var(--bg-3); border-radius: 12px; padding: 20px; font-size: 14px; }
+.ios-way h4 { margin: 0 0 10px; font-size: 16px; color: var(--rose); }
+.ios-way p { margin: 0 0 8px; }
+.ios-way ol { margin: 0 0 8px; padding-left: 20px; }
+.ios-way li { margin-bottom: 6px; }
+.ios-way code { font-size: 12px; word-break: break-all; }
+.ios-note { color: var(--muted); font-size: 13px; }
+@media (max-width: 900px) { .ios-ways { grid-template-columns: 1fr; } .ios-card { padding: 26px 22px; } }
+.ios-head .icon { margin-bottom: 0; }
+.ios-way p:not(.ios-note) { color: var(--text); }
+.ios-way code { word-break: normal; overflow-wrap: anywhere; }
